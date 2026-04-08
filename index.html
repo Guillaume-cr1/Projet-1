@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio </title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Mon Portfolio</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Accueil</a></li>
+                <li><a href="pages/cv.html" class="nav-link">CV</a></li>
+                <li><a href="pages/projet.html" class="nav-link">Projet</a></li>
+                <li><a href="pages/lycee.html" class="nav-link">High School</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Guillaume Crampé</h1>
+            <p class="hero-subtitle">Étudiant BTS SIO </p>
+            <a href="pages/cv.html" class="btn btn-primary">Découvrir mon CV</a>
+        </div>
+    </header>
+    <main>
+        <section class="about">
+            <div class="container">
+                <h2>À propos de moi</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Étudiant en BTS SIO (Services Informatiques aux Organisations) option SLAM, 
+                        je suis passionné par le développement web, la cybersécurité et les nouvelles technologies.</p>
+                        <p>Ponctuel, organisé et doté d'un excellent relationnel, j'aime travailler en équipe 
+                        et relever de nouveaux défis. Je recherche activement un stage pour approfondir mes 
+                        compétences et contribuer à des projets innovants.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="images/profil.jpg" alt="Guillaume Crampé">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="competences">
+            <div class="container">
+                <h2>Mes Compétences</h2>
+                <div class="competences-grid">
+                    <div class="competence-card">
+                        <h3>Développement Web</h3>
+                        <p>HTML5, CSS3, JavaScript- Création de sites responsives et dynamiques</p>
+                    </div>
+                    <div class="competence-card">
+                        <h3>Design Graphique</h3>
+                        <p>Adobe Illustrator, Photoshop - Création de visuels et d'affiches professionnelles</p>
+                    </div>
+                    <div class="competence-card">
+                        <h3>Cybersécurité</h3>
+                        <p>Veille technologique, sécurité des systèmes et protection des données</p>
+                    </div>
+                    <div class="competence-card">
+                        <h3>Outils Bureautiques</h3>
+                        <p>Pack Office (Word, Excel, PowerPoint) - Gestion de projets et documentation</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Me Contacter</h2>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="nom">Nom :</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email :</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message :</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Guillaume Crampé - Portfolio. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
